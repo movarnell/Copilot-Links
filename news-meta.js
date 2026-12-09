@@ -1,7 +1,7 @@
 window.newsFeedMeta = {
-  updatedAt: "2026-12-08T09:02:08-06:00",
-  displayUpdatedAt: "December 8, 2026 at 9:02 AM CT",
-  message: "Articles last updated December 8, 2026 at 9:02 AM CT.",
+  updatedAt: "2026-12-09T08:05:47-06:00",
+  displayUpdatedAt: "December 9, 2026 at 8:05 AM CT",
+  message: "Articles last updated December 9, 2026 at 8:05 AM CT.",
 };
 
 (function renderNewsFeedMeta() {
