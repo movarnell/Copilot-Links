@@ -48,3 +48,4 @@ document.write('<script src="news-latest-20261206.js"><\/script>');
 document.write('<script src="news-latest-20261208.js"><\/script>');
 document.write('<script src="news-latest-20261209.js"><\/script>');
 document.write('<script src="news-latest-20261210.js"><\/script>');
+document.write('<script src="news-latest-20261211.js"><\/script>');
