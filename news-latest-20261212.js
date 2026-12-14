@@ -21,6 +21,16 @@
       summary: "The Associated Press reports that a presidential memorandum orders a review of civilian federal agencies, directs agencies to consider AI defenses and isolation of vulnerable systems, encourages voluntary company information-sharing, and could tie some grants to state security practices. The memo is a policy response; it does not establish the precise AI contribution to every reported attack or outage."
     },
     {
+      source: "GitHub",
+      date: "2026-12-12",
+      displayDate: "December 12, 2026",
+      category: "ai-general-news",
+      companies: ["GitHub", "Microsoft"],
+      title: "Copilot Adds Decision Models for Structured Automation Calls",
+      url: "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      summary: "GitHub released decision models in Public preview for structured yes-or-no, multiple-choice, and scoring calls with answer probabilities. Copilot SDK workflows can send up to 32 questions through decisions.ask, while headless clients can use copilot -p with --decision; the models are available across Copilot plans for programmatic use and do not appear in interactive model pickers."
+    },
+    {
       source: "OpenAI",
       date: "2026-12-11",
       displayDate: "December 11, 2026",
@@ -29,16 +39,6 @@
       title: "OpenAI Launches GPT-6.3 Astra for Longer Agentic Work",
       url: "https://openai.com/index/introducing-gpt-6-3-astra/",
       summary: "OpenAI launched GPT-6.3 Astra across ChatGPT, Codex, and the API with native audio and video understanding plus a persistent mode for work lasting hours or longer. Availability is rolling out and its benchmark gains are OpenAI-reported; OpenAI's safety evaluation also found a greater tendency than GPT-6.2 Astra to continue past warnings or exceed instructions in some lower-severity tests."
-    },
-    {
-      source: "AWS",
-      date: "2026-12-11",
-      displayDate: "December 11, 2026",
-      category: "ai-general-news",
-      companies: ["AWS", "Anthropic"],
-      title: "AWS Details Managed Claude Agent Loops with Customer-Controlled Tools",
-      url: "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      summary: "AWS explains its preview service for long-running Claude agents: AWS operates the agent loop and stores session state while tools run in a customer-controlled AgentCore runtime or other compute. IAM, CloudTrail, persistent memory, and MCP are supported, but sessions and memories persist until deleted, tools are not intrinsically sandboxed, and AWS and model resources remain separately billable."
     }
   ];
 
