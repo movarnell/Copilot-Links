@@ -58,3 +58,5 @@ document.write('<script src="news-latest-20261217.js"><\/script>');
 document.write('<script src="news-latest-20261218.js"><\/script>');
 document.write('<script src="news-latest-20261220.js"><\/script>');
 document.write('<script src="news-latest-20261221.js"><\/script>');
+document.write('<script src="news-latest-20261222.js"><\/script>');
+document.write('<script src="news-latest-20261223.js"><\/script>');
